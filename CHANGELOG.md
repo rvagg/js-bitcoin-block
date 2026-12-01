@@ -1,3 +1,9 @@
+## [3.0.19](https://github.com/rvagg/js-bitcoin-block/compare/v3.0.18...v3.0.19) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#67](https://github.com/rvagg/js-bitcoin-block/issues/67)) ([9def0d5](https://github.com/rvagg/js-bitcoin-block/commit/9def0d5eebb0d707cd68ba251663635482a64b64))
+
 ## [3.0.18](https://github.com/rvagg/js-bitcoin-block/compare/v3.0.17...v3.0.18) (2026-11-02)
 
 ### Trivial Changes
