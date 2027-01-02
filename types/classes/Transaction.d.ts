@@ -143,9 +143,9 @@ declare class BitcoinTransaction {
     encode(_noWitness?: typeof HASH_NO_WITNESS): Uint8Array;
 }
 declare namespace BitcoinTransaction {
-    var decode: (_bytes: Uint8Array, _strictLengthUsage: boolean) => BitcoinTransaction;
-    var isPorcelainSegWit: (porcelain: TransactionPorcelain) => boolean;
-    var fromPorcelain: (porcelain: TransactionPorcelain) => BitcoinTransaction;
+    export var decode: (_bytes: Uint8Array, _strictLengthUsage: boolean) => BitcoinTransaction;
+    export var isPorcelainSegWit: (porcelain: TransactionPorcelain) => boolean;
+    export var fromPorcelain: (porcelain: TransactionPorcelain) => BitcoinTransaction;
     export { HASH_NO_WITNESS };
     export var _nativeName: string;
     export var _decodePropertiesDescriptor: {
